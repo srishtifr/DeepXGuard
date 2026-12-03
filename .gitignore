@@ -1,0 +1,38 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset
+dataset/
+
+# Model checkpoints
+models/
+*.pth
+*.pt
+
+# Uploaded files
+uploads/
+
+# Local testing image
+test_image.jpg
+
+# Build files
+.dist/
+dist/
+
+# Generated temporary outputs
+# outputs/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
